@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kumo Style - Contacte</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Kumo<span>Style</span></h1>
+        <nav>
+            <a href="../index.html">Inici</a>
+            <a href="roba.html">Roba</a>
+            <a href="contacte.html">Contacte</a>
+            <a href="cistell.html">Cistell</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-title">
+            <p class="tag">Ajuda i informació</p>
+            <h1>Contacta<br><span>amb nosaltres</span></h1>
+            <p>Tens dubtes sobre una talla o un producte? Escriu-nos.</p>
+        </section>
+
+        <div class="contact-info">
+            <h2>Kumo Style</h2>
+            <p>Roba casual i tècnica per a esports de combat.</p>
+            <h3>Horari</h3>
+            <p>Dilluns a divendres<br>09:00 - 18:00</p>
+            <h3>Correu</h3>
+            <p>info@kumostyle.cat</p>
+            <h3>Telèfon</h3>
+            <p>973 000 000</p>
+        </div>
+
+        <form class="contact-form" action="#" method="post">
+            <h2>Envia'ns un missatge</h2>
+            <h3>Les teves dades</h3>
+            <label for="nom">Nom i cognoms</label>
+            <input type="text" id="nom" name="nom" placeholder="Escriu el teu nom">
+            <label for="email">Correu electrònic</label>
+            <input type="email" id="email" name="email" placeholder="nom@exemple.com">
+            <label for="telefon">Telèfon (opcional)</label>
+            <input type="tel" id="telefon" name="telefon" placeholder="600 000 000">
+            <h3>La teva consulta</h3>
+            <label for="motiu">Motiu del contacte</label>
+            <input type="text" id="motiu" name="motiu" placeholder="Tallatges, enviament, productes...">
+            <label for="comanda">Número de comanda (opcional)</label>
+            <input type="text" id="comanda" name="comanda" placeholder="Per exemple: KS-12345">
+            <label>Com prefereixes que et contactem?</label>
+            <input type="radio" id="correu" name="contacte" value="correu" checked>
+            <label class="radio-label" for="correu">Per correu</label>
+            <input type="radio" id="telefon-radio" name="contacte" value="telefon">
+            <label class="radio-label" for="telefon-radio">Per telèfon</label>
+            <label for="missatge">Missatge</label>
+            <textarea id="missatge" name="missatge" placeholder="Explica'ns en què et podem ajudar"></textarea>
+            <input type="checkbox" id="privacitat" name="privacitat">
+            <label class="check-label" for="privacitat">He llegit i accepto la política de privacitat</label>
+            <button class="button" type="submit">Enviar consulta</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>© 2026 Kumo Style · Ropa de combat</p>
+    </footer>
+</body>
+</html>

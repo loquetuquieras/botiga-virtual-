@@ -1,0 +1,309 @@
+body {
+    margin: 0;
+    background-color: #f2f2f2;
+    color: #222222;
+    font-family: Arial, sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+header {
+    padding: 22px 6%;
+    background-color: #111111;
+    color: white;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+header h1 span {
+    color: #e31b23;
+}
+
+nav {
+    margin-top: 18px;
+}
+
+nav a {
+    display: inline-block;
+    margin-right: 25px;
+    color: white;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e31b23;
+}
+
+main {
+    width: 88%;
+    max-width: 1000px;
+    margin: 35px auto;
+}
+
+.hero {
+    padding: 35px;
+    border: 2px solid #dddddd;
+    border-radius: 8px;
+    background-color: white;
+}
+
+.hero-text {
+    display: inline-block;
+    width: 48%;
+    vertical-align: top;
+}
+
+.hero-image {
+    display: inline-block;
+    width: 48%;
+    vertical-align: top;
+}
+
+.hero-image img {
+    width: 100%;
+    border: 2px solid #111111;
+    border-radius: 8px;
+}
+
+.tag {
+    display: inline-block;
+    padding: 8px 12px;
+    background-color: #e31b23;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.hero h2 {
+    margin: 15px 0;
+    font-size: 50px;
+}
+
+.hero h2 span {
+    color: #e31b23;
+}
+
+.hero p {
+    line-height: 1.6;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 12px 20px;
+    border: 0;
+    background-color: #e31b23;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.button:hover {
+    background-color: #111111;
+}
+
+.shipping {
+    margin: 25px 0;
+    padding: 16px;
+    border: 2px solid #111111;
+    background-color: white;
+    text-align: center;
+    font-weight: bold;
+}
+
+.categories {
+    text-align: center;
+}
+
+.categories h2 {
+    font-size: 32px;
+}
+
+.category {
+    display: inline-block;
+    width: 21%;
+    margin: 1%;
+    padding: 18px 10px;
+    vertical-align: top;
+    border: 2px solid #111111;
+    border-radius: 8px;
+    background-color: white;
+}
+
+.category:hover {
+    border-color: #e31b23;
+}
+
+.category-icon {
+    width: 75px;
+    margin: 0 auto;
+    padding: 25px 0;
+    border-radius: 50%;
+    background-color: #111111;
+    color: #e31b23;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.category h3 {
+    margin-bottom: 0;
+}
+
+.featured {
+    margin-top: 35px;
+    padding: 25px;
+    border: 2px solid #e31b23;
+    background-color: #111111;
+    color: white;
+    text-align: center;
+}
+
+.featured h2 {
+    margin-top: 0;
+}
+
+.page-title {
+    padding: 35px;
+    border: 2px solid #111111;
+    background-color: #111111;
+    color: white;
+}
+
+.page-title h1 {
+    margin: 8px 0;
+    font-size: 45px;
+}
+
+.page-title h1 span {
+    color: #e31b23;
+}
+
+.page-title p {
+    line-height: 1.6;
+}
+
+.product-card {
+    display: inline-block;
+    width: 29%;
+    margin: 1%;
+    padding: 1%;
+    vertical-align: top;
+    border: 2px solid #dddddd;
+    border-radius: 8px;
+    background-color: white;
+}
+
+.product-card img {
+    width: 100%;
+    border: 1px solid #dddddd;
+}
+
+.brand-name {
+    margin: 15px 0 5px;
+    color: #777777;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.product-card h3 {
+    margin: 8px 0;
+    font-size: 20px;
+}
+
+.price {
+    color: #e31b23;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.contact-info {
+    display: inline-block;
+    width: 31%;
+    padding: 2%;
+    vertical-align: top;
+    border: 2px solid #111111;
+    background-color: #111111;
+    color: white;
+}
+
+.contact-info h2,
+.contact-info h3 {
+    color: #e31b23;
+}
+
+.contact-form {
+    display: inline-block;
+    width: 58%;
+    padding: 2%;
+    vertical-align: top;
+    border: 2px solid #dddddd;
+    background-color: white;
+}
+
+.contact-form h2 {
+    margin-top: 0;
+}
+
+.contact-form h3 {
+    color: #e31b23;
+}
+
+label {
+    display: block;
+    margin-top: 14px;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border: 1px solid #999999;
+}
+
+textarea {
+    height: 90px;
+}
+
+.radio-label,
+.check-label {
+    display: inline;
+    margin-right: 15px;
+    font-weight: normal;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+}
+
+.empty-cart {
+    padding: 60px 25px;
+    border: 2px solid #111111;
+    background-color: white;
+    text-align: center;
+}
+
+.empty-cart h2 {
+    margin-top: 0;
+}
+
+footer {
+    margin-top: 60px;
+    padding: 25px;
+    background-color: #111111;
+    color: white;
+    text-align: center;
+}
